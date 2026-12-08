@@ -884,3 +884,34 @@ section.reservation {
 .reservation-heading .eyebrow {
   display: block;
 }
+
+/* =================================
+   LOGO ROMA WEB
+================================= */
+
+.site-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.footer .site-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.site-logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.footer .site-logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
